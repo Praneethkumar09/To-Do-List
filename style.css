@@ -80,3 +80,130 @@ button:hover {
   justify-content: center;
   flex-direction: column;
 }
+
+/* To-Do List Layout */
+.row{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.row input{
+    flex:1;
+    min-width:0;
+    margin-bottom:0;
+}
+
+.row button{
+    width:auto;
+}
+
+/* Task Statistics */
+.stats{
+    display:flex;
+    justify-content:space-between;
+    gap:8px;
+    padding:14px 10px;
+    margin-bottom:20px;
+    background:#0f172a;
+    border-radius:10px;
+    font-size:13px;
+}
+
+.stats span{
+    color:#38bdf8;
+    font-weight:bold;
+}
+
+/* Filters */
+.filters{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.filter{
+    flex:1;
+    padding:10px;
+    background:#334155;
+}
+
+.filter.active{
+    background:#0284c7;
+}
+
+/* Task List */
+ul{
+    list-style:none;
+}
+
+li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:10px;
+    padding:12px;
+    margin-bottom:10px;
+    background:#0f172a;
+    border:1px solid #334155;
+    border-radius:9px;
+}
+
+li span{
+    flex:1;
+    overflow-wrap:anywhere;
+    cursor:pointer;
+}
+
+.done{
+    text-decoration:line-through;
+    color:#64748b;
+}
+
+/* Action Buttons */
+.actions{
+    display:flex;
+    gap:6px;
+}
+
+.actions button{
+    width:auto;
+    padding:7px 10px;
+    font-size:13px;
+}
+
+.edit-btn{
+    background:#d97706;
+}
+
+.del-btn{
+    background:#dc2626;
+}
+
+/* Empty Message */
+#emptyMessage{
+    text-align:center;
+    color:#94a3b8;
+    padding:20px 0;
+}
+
+.subtitle{
+    text-align:center;
+    color:#94a3b8;
+    margin-bottom:20px;
+}
+
+/* Mobile Responsive */
+@media(max-width:450px){
+    .card{
+        padding:18px;
+    }
+
+    .stats{
+        flex-direction:column;
+    }
+
+    .row{
+        gap:8px;
+    }
+}
